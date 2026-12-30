@@ -19,6 +19,7 @@
 - Linnean Society [The LinnéSys: Systematics Research Fund](https://www.linnean.org/the-society/medals-awards-prizes-grants/linnesys-fund), (undergraduate award also avalable)
 - Phipps Conservatory and Botanical Gardens [Botany in Action](https://www.phipps.conservatory.org/green-innovation/for-the-world/botany-in-action/call-for-proposals), Due Jan.
 - Idaho Native Plant Society  [Education Research Inventory Grant](https://idahonativeplants.org/erig-news/), Due Dec.
+- Society for Integrative and Comparative Biology (SICB) [Grants In Aid Of Research Program (GIAR)](https://sicb.org/grants-in-aid-of-research-program-giar/), Due Oct.
 
 ## Travel grants
 - Botanical Society of America [Botany Conference Travel Awards for Students](https://botany.org/home/awards/travel-awards-for-students/grad_postdoc_travel.html), (undergraduate award also avalable)
